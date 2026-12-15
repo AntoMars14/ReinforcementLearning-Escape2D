@@ -1,0 +1,123 @@
+{
+    "Enemy": {
+        "checkpoints": [
+            {
+                "steps": 8499974,
+                "file_path": "results\\escape2D_2_189\\Enemy\\Enemy-8499974.onnx",
+                "reward": -1.227699773652213,
+                "creation_time": 1717348546.171845,
+                "auxillary_file_paths": [
+                    "results\\escape2D_2_189\\Enemy\\Enemy-8499974.pt"
+                ]
+            },
+            {
+                "steps": 8999859,
+                "file_path": "results\\escape2D_2_189\\Enemy\\Enemy-8999859.onnx",
+                "reward": -1.5804853034870965,
+                "creation_time": 1717349083.3523886,
+                "auxillary_file_paths": [
+                    "results\\escape2D_2_189\\Enemy\\Enemy-8999859.pt"
+                ]
+            },
+            {
+                "steps": 9499972,
+                "file_path": "results\\escape2D_2_189\\Enemy\\Enemy-9499972.onnx",
+                "reward": -2.488999537059239,
+                "creation_time": 1717349622.7553818,
+                "auxillary_file_paths": [
+                    "results\\escape2D_2_189\\Enemy\\Enemy-9499972.pt"
+                ]
+            },
+            {
+                "steps": 9999929,
+                "file_path": "results\\escape2D_2_189\\Enemy\\Enemy-9999929.onnx",
+                "reward": -0.9820823449155559,
+                "creation_time": 1717350159.559743,
+                "auxillary_file_paths": [
+                    "results\\escape2D_2_189\\Enemy\\Enemy-9999929.pt"
+                ]
+            },
+            {
+                "steps": 10000441,
+                "file_path": "results\\escape2D_2_189\\Enemy\\Enemy-10000441.onnx",
+                "reward": -0.9820823449155559,
+                "creation_time": 1717350159.6292994,
+                "auxillary_file_paths": [
+                    "results\\escape2D_2_189\\Enemy\\Enemy-10000441.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 10000441,
+            "file_path": "results\\escape2D_2_189\\Enemy.onnx",
+            "reward": -0.9820823449155559,
+            "creation_time": 1717350159.6292994,
+            "auxillary_file_paths": [
+                "results\\escape2D_2_189\\Enemy\\Enemy-10000441.pt"
+            ]
+        }
+    },
+    "Player": {
+        "checkpoints": [
+            {
+                "steps": 3499996,
+                "file_path": "results\\escape2D_2_189\\Player\\Player-3499996.onnx",
+                "reward": 1.5320001482963561,
+                "creation_time": 1717346941.515705,
+                "auxillary_file_paths": [
+                    "results\\escape2D_2_189\\Player\\Player-3499996.pt"
+                ]
+            },
+            {
+                "steps": 3999923,
+                "file_path": "results\\escape2D_2_189\\Player\\Player-3999923.onnx",
+                "reward": 1.5723078571833098,
+                "creation_time": 1717348010.0877879,
+                "auxillary_file_paths": [
+                    "results\\escape2D_2_189\\Player\\Player-3999923.pt"
+                ]
+            },
+            {
+                "steps": 4499893,
+                "file_path": "results\\escape2D_2_189\\Player\\Player-4499893.onnx",
+                "reward": 0.49386375126513565,
+                "creation_time": 1717349082.8137975,
+                "auxillary_file_paths": [
+                    "results\\escape2D_2_189\\Player\\Player-4499893.pt"
+                ]
+            },
+            {
+                "steps": 4999935,
+                "file_path": "results\\escape2D_2_189\\Player\\Player-4999935.onnx",
+                "reward": 0.9251516407186334,
+                "creation_time": 1717350158.3342934,
+                "auxillary_file_paths": [
+                    "results\\escape2D_2_189\\Player\\Player-4999935.pt"
+                ]
+            },
+            {
+                "steps": 5000635,
+                "file_path": "results\\escape2D_2_189\\Player\\Player-5000635.onnx",
+                "reward": 0.726190603914715,
+                "creation_time": 1717350159.6985168,
+                "auxillary_file_paths": [
+                    "results\\escape2D_2_189\\Player\\Player-5000635.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 5000635,
+            "file_path": "results\\escape2D_2_189\\Player.onnx",
+            "reward": 0.726190603914715,
+            "creation_time": 1717350159.6985168,
+            "auxillary_file_paths": [
+                "results\\escape2D_2_189\\Player\\Player-5000635.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.0.0",
+        "torch_version": "2.2.2+cu121"
+    }
+}
